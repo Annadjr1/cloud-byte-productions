@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="600" height="800">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2=".35" y2="1"><stop offset="0" stop-color="#C0C9D9"/><stop offset="1" stop-color="#EBC9AE"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="300" height="400" fill="url(#bg)"/>
+<circle cx="150" cy="180" r="120" fill="url(#glow)"/>
+<ellipse cx="60" cy="330" rx="80" ry="22" fill="#fff" opacity=".32"/><ellipse cx="250" cy="350" rx="90" ry="24" fill="#fff" opacity=".32"/><ellipse cx="40" cy="80" rx="50" ry="14" fill="#fff" opacity=".32"/><ellipse cx="270" cy="250" rx="50" ry="13" fill="#fff" opacity=".32"/><ellipse cx="150" cy="342" rx="92" ry="12" fill="#1F2430" opacity=".08"/>
+
+<polygon points="112,226 92,330 120,312 136,338 150,240" fill="#7DA3BB" stroke="#1F2430" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="188,226 208,330 180,312 164,338 150,240" fill="#DDAD95" stroke="#1F2430" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="150.0,106.0 162.5,117.2 178.3,111.6 185.6,126.8 202.3,127.7 203.2,144.4 218.4,151.7 212.8,167.5 224.0,180.0 212.8,192.5 218.4,208.3 203.2,215.6 202.3,232.3 185.6,233.2 178.3,248.4 162.5,242.8 150.0,254.0 137.5,242.8 121.7,248.4 114.4,233.2 97.7,232.3 96.8,215.6 81.6,208.3 87.2,192.5 76.0,180.0 87.2,167.5 81.6,151.7 96.8,144.4 97.7,127.7 114.4,126.8 121.7,111.6 137.5,117.2" fill="#EBC9AE" stroke="#1F2430" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="150" cy="180" r="48" fill="#FBF9F8" stroke="#1F2430" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="138.7,159.6 176.1,180 138.7,200.4" fill="#DDAD95" stroke="#1F2430" stroke-width="5" stroke-linejoin="round"/>
+<path d="M238,74 C241.96,88.04 241.96,88.04 256,92 C241.96,95.96 241.96,95.96 238,110 C234.04,95.96 234.04,95.96 220,92 C234.04,88.04 234.04,88.04 238,74Z" fill="#FBF9F8" stroke="#1F2430" stroke-width="4" stroke-linejoin="round"/><path d="M62,108 C64.64,117.36 64.64,117.36 74,120 C64.64,122.64 64.64,122.64 62,132 C59.36,122.64 59.36,122.64 50,120 C59.36,117.36 59.36,117.36 62,108Z" fill="#B0AEC6" stroke="#1F2430" stroke-width="4" stroke-linejoin="round"/>
+</svg>

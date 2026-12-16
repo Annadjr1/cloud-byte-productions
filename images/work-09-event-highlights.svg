@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="600" height="800">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2=".35" y2="1"><stop offset="0" stop-color="#C0C9D9"/><stop offset="1" stop-color="#B0AEC6"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="300" height="400" fill="url(#bg)"/>
+<circle cx="150" cy="300" r="120" fill="url(#glow)"/>
+<ellipse cx="60" cy="330" rx="80" ry="22" fill="#fff" opacity=".32"/><ellipse cx="250" cy="350" rx="90" ry="24" fill="#fff" opacity=".32"/><ellipse cx="40" cy="80" rx="50" ry="14" fill="#fff" opacity=".32"/><ellipse cx="270" cy="250" rx="50" ry="13" fill="#fff" opacity=".32"/><ellipse cx="150" cy="342" rx="92" ry="12" fill="#1F2430" opacity=".08"/>
+
+<polygon points="64,62 84,52 190,330 112,340" fill="#fff" opacity=".42"/>
+<polygon points="236,62 216,52 110,330 188,340" fill="#fff" opacity=".42"/>
+<rect x="50" y="40" width="40" height="28" rx="7" fill="#1F2430" transform="rotate(25 70 54)"/>
+<rect x="210" y="40" width="40" height="28" rx="7" fill="#1F2430" transform="rotate(-25 230 54)"/>
+<rect x="70" y="150" width="10" height="5" rx="1.5" fill="#DDAD95" transform="rotate(30 70 150)"/><rect x="230" y="140" width="10" height="5" rx="1.5" fill="#7DA3BB" transform="rotate(-25 230 140)"/><rect x="96" y="260" width="10" height="5" rx="1.5" fill="#B0AEC6" transform="rotate(60 96 260)"/><rect x="214" y="250" width="10" height="5" rx="1.5" fill="#DDAD95" transform="rotate(-50 214 250)"/><rect x="60" y="220" width="10" height="5" rx="1.5" fill="#7DA3BB" transform="rotate(10 60 220)"/><rect x="246" y="200" width="10" height="5" rx="1.5" fill="#B0AEC6" transform="rotate(40 246 200)"/><rect x="122" y="120" width="10" height="5" rx="1.5" fill="#EBC9AE" transform="rotate(-30 122 120)"/><rect x="186" y="112" width="10" height="5" rx="1.5" fill="#BAD9E6" transform="rotate(20 186 112)"/>
+<g stroke="#1F2430" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M150 236 V330"/><path d="M120 336 H180"/></g>
+<rect x="134" y="168" width="32" height="62" rx="16" fill="#1F2430"/>
+<g stroke="#FBF9F8" stroke-width="3" opacity=".7"><path d="M140 182 H160 M140 192 H160 M140 202 H160"/></g>
+<rect x="132" y="212" width="36" height="10" rx="3" fill="#DDAD95" stroke="#1F2430" stroke-width="4"/>
+</svg>
